@@ -1,0 +1,7 @@
+# Python 3.11, evaluation, mask generation, preprocessing and the tests
+numpy==1.26.4
+scipy==1.11.4
+pandas==2.1.4
+h5py>=3.7,<4
+netCDF4==1.6.2
+cftime==1.6.2

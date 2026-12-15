@@ -1,0 +1,57 @@
+{
+  "model": {
+    "feature_cols": [
+      "time",
+      "latitude",
+      "longitude"
+    ],
+    "target_col": "sst",
+    "freq": "D",
+    "timetype": "index",
+    "depth": 2,
+    "width": 256,
+    "fourier_degrees": [
+      5,
+      5,
+      5
+    ],
+    "interactions": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ]
+    ],
+    "observation_model": "NORMAL",
+    "standardize": [
+      "latitude",
+      "longitude"
+    ],
+    "num_seasonal_harmonics": null,
+    "seasonality_periods": null
+  },
+  "training": {
+    "seed": 0,
+    "ensemble_size": 4,
+    "learning_rate": 0.001,
+    "num_epochs": 2000,
+    "batch_size": 32768,
+    "num_splits": 1
+  },
+  "evaluation": {
+    "batch_size": 65536,
+    "ssim_range_C": 28.509998829999997,
+    "psnr_range_C": 40.0,
+    "distance_edges_px": [
+      25,
+      75
+    ]
+  }
+}
