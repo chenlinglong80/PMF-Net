@@ -1,0 +1,33 @@
+# Inputs and local runs
+/data/
+/work/
+/outputs/
+*.nc
+*.h5
+*.pkl
+*.part
+*.log
+*.zip
+**/train.csv
+**/validation.csv
+**/predictions.csv
+**/matches.csv
+**/PMF_fit_*.json
+*.npz
+!masks/fixed_masks.npz
+!masks/ocean_packed.npz
+!checkpoints/pmf_disk15_m4.npz
+
+# Python, notebook and local environment files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+.env*
+.netrc
+*.pem
+credentials*.json
+.DS_Store
+Thumbs.db
